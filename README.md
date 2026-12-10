@@ -79,7 +79,7 @@ Requirements: JDK `[version]`
 
 | No | Name | Matric Number | Classes | Features |
 |---|---|---|---|---|
-| 1 | NABILLA DINDA SYAHARANI (Leader) | 25062116 | `AirportSystem`, `Operation`, `MyStack` | Check-in, load and unload baggage, cancel flight, remove passenger, undo, integration |
+| 1 | NABILLA DINDA SYAHARANI | 25062116 | `AirportSystem`, `Operation`, `MyStack` | Check-in, load and unload baggage, cancel flight, remove passenger, undo, integration |
 | 2 | HANIS NABILA BINTI ABDUL HALIM | 24055781 | `Node`, `MyLinkedList`, `MyQueue` | Linked list and baggage queue |
 | 3 | CHOW YUET MUN | 25067560 | `Passenger`, `Baggage`, `Main` | View data, search |
 | 4 | YEONG CHEE YAW | 23005020 | `Flight`, `FlightPriorityQueue` | Dispatch and depart flight |
