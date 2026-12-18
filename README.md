@@ -144,8 +144,8 @@ Requirements: JDK 8 or higher (the exact version is set in `pom.xml`)
 |---|---|---|---|---|
 | 1 | NABILLA DINDA SYAHARANI | 25062116 | `AirportSystem`, `Operation`, `MyStack` | Check-in, load and unload baggage, cancel flight, remove passenger, undo, integration |
 | 2 | HANIS NABILA BINTI ABDUL HALIM | 24055781 | `Node`, `MyLinkedList`, `MyQueue` | Linked list and baggage queue |
-| 3 | CHOW YUET MUN | 25067560 | `Passenger`, `Baggage`, `Main`, `MyHashMap` | View data, search, hash map lookups |
+| 3 | CHOW YUET MUN | 25067560 | `Passenger`, `Baggage`, `Main` | View data, search |
 | 4 | YEONG CHEE YAW | 23005020 | `Flight`, `FlightPriorityQueue` | Dispatch and depart flight |
-| 5 | ZUHAER ASHFAQ AHSAN | 25081290 | `Edge`, `TerminalGraph` | Manage routes, shortest path, route baggage |
+| 5 | ZUHAER ASHFAQ AHSAN | 25081290 | `Edge`, `TerminalGraph`, `MyHashMap`| Manage routes, shortest path, route baggage,  hash map lookups|
 
 The feature logic for all menu options lives in `AirportSystem` (maintained by Dinda). Everyone tests their own part, prepares their own slides and presents it in the 5-minute video.
