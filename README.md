@@ -130,9 +130,7 @@ flowchart TB
 
 ## 🚀 How to Run
 
-Requirements: JDK 8 or higher (the exact version is set in `pom.xml`)
-
-1. Open the project in your IDE (NetBeans, IntelliJ or Eclipse).
+1. Open the project in your NetBeans.
 2. Run `Main.java`.
 3. Choose an option from the menu. Enter `11` to exit.
 
